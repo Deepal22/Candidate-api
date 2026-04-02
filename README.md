@@ -97,6 +97,7 @@ Optional query params:
 ## 🚀 Live Demo
 
 👉 deployed link here
+https://candidate-api-om6u.onrender.com/docs
 
 ---
 
